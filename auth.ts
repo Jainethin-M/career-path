@@ -97,9 +97,9 @@ export const authConfig = {
     },
     async session({ session, token }) {
       if (session.user && token.id) {
-        session.user.id = token.id;
-        session.user.role = token.role ?? "user";
-        session.user.googleId = token.googleId;
+        session.user.id = String(token.id);
+        session.user.role = (token.role as UserRole) ?? "user";
+        session.user.googleId = token.googleId ? String(token.googleId) : undefined;
       }
       return session;
     }

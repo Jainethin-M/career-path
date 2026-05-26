@@ -42,7 +42,7 @@ export async function PATCH(request: NextRequest, context: RouteContext) {
     const update: Record<string, unknown> = { $set: fieldsToSet };
 
     if (data.status === "Completed") fieldsToSet.completionDate = data.completionDate ?? new Date();
-    else if (data.status && data.status !== "Completed") update.$unset = { completionDate: "" };
+    else if (data.status) update.$unset = { completionDate: "" };
     else if (data.completionDate) fieldsToSet.completionDate = data.completionDate;
 
     const updatedDoc = await ProgressModel.findOneAndUpdate(

@@ -27,31 +27,33 @@ function toLayerArray(value: unknown): CareerLayer[] {
   });
 }
 
-export function serializeCareerPath(document: RawDocument): CareerPathDTO {
+export function serializeCareerPath(document: unknown): CareerPathDTO {
+  const doc = document as any;
   return {
-    _id: toId(document._id),
-    name: String(document.name ?? ""),
-    description: document.description ? String(document.description) : "",
-    layers: toLayerArray(document.layers),
-    createdAt: toISO(document.createdAt),
-    updatedAt: toISO(document.updatedAt)
+    _id: toId(doc._id),
+    name: String(doc.name ?? ""),
+    description: doc.description ? String(doc.description) : "",
+    layers: toLayerArray(doc.layers),
+    createdAt: toISO(doc.createdAt),
+    updatedAt: toISO(doc.updatedAt)
   };
 }
 
-export function serializeProgress(document: RawDocument): ProgressDTO {
+export function serializeProgress(document: unknown): ProgressDTO {
+  const doc = document as any;
   return {
-    _id: toId(document._id),
-    userId: toId(document.userId),
-    careerPathId: toId(document.careerPathId),
-    layerName: String(document.layerName ?? ""),
-    technologyName: String(document.technologyName ?? ""),
-    resourceUrl: document.resourceUrl ? String(document.resourceUrl) : "",
-    notes: document.notes ? String(document.notes) : "",
-    projectTitle: document.projectTitle ? String(document.projectTitle) : "",
-    projectUrl: document.projectUrl ? String(document.projectUrl) : "",
-    status: (document.status as ProgressStatus | undefined) ?? "Not Started",
-    completionDate: toISO(document.completionDate),
-    createdAt: toISO(document.createdAt),
-    updatedAt: toISO(document.updatedAt)
+    _id: toId(doc._id),
+    userId: toId(doc.userId),
+    careerPathId: toId(doc.careerPathId),
+    layerName: String(doc.layerName ?? ""),
+    technologyName: String(doc.technologyName ?? ""),
+    resourceUrl: doc.resourceUrl ? String(doc.resourceUrl) : "",
+    notes: doc.notes ? String(doc.notes) : "",
+    projectTitle: doc.projectTitle ? String(doc.projectTitle) : "",
+    projectUrl: doc.projectUrl ? String(doc.projectUrl) : "",
+    status: (doc.status as ProgressStatus | undefined) ?? "Not Started",
+    completionDate: toISO(doc.completionDate),
+    createdAt: toISO(doc.createdAt),
+    updatedAt: toISO(doc.updatedAt)
   };
 }
