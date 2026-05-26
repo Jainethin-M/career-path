@@ -1,0 +1,70 @@
+[
+  {
+    "name": "CI/CD",
+    "description": "A continuous delivery roadmap that covers building, testing, releasing, deploying, operating, and monitoring modern software systems.",
+    "layers": [
+      { "name": "Build", "technologies": ["Git", "GitHub Actions", "Maven", "Gradle"] },
+      { "name": "Test", "technologies": ["Jest", "Playwright", "JUnit", "SonarQube"] },
+      { "name": "Release", "technologies": ["Semantic Versioning", "Docker Registry", "GitHub Releases"] },
+      { "name": "Deploy", "technologies": ["Docker", "AWS", "Terraform"] },
+      { "name": "Operate", "technologies": ["Kubernetes", "Ansible", "Helm"] },
+      { "name": "Monitor", "technologies": ["Prometheus", "Grafana", "OpenTelemetry"] }
+    ]
+  },
+  {
+    "name": "Cyber Security",
+    "description": "A defensive and offensive security learning path covering discovery, human risk, vulnerability analysis, exploitation, and persistence concepts.",
+    "layers": [
+      { "name": "Reconnaissance", "technologies": ["Nmap", "Shodan", "WHOIS", "theHarvester"] },
+      { "name": "Dumpster Diving", "technologies": ["Metadata Analysis", "OSINT Framework", "Google Dorks"] },
+      { "name": "Social Engineering", "technologies": ["Phishing Awareness", "Pretexting", "GoPhish"] },
+      { "name": "Vulnerability Analysis", "technologies": ["OWASP Top 10", "Burp Suite", "Nessus", "Nikto"] },
+      { "name": "Exploitation", "technologies": ["Metasploit", "SQLMap", "Privilege Escalation Labs"] },
+      { "name": "Persistence", "technologies": ["MITRE ATT&CK", "Detection Engineering", "SIEM Hunting"] }
+    ]
+  },
+  {
+    "name": "Cloud Engineering",
+    "description": "Cloud infrastructure fundamentals for designing, automating, securing, and operating cloud-native platforms.",
+    "layers": [
+      { "name": "Foundations", "technologies": ["AWS IAM", "Azure Entra ID", "Google Cloud IAM", "Networking"] },
+      { "name": "Compute", "technologies": ["EC2", "Lambda", "Cloud Run", "Azure Functions"] },
+      { "name": "Storage", "technologies": ["S3", "Cloud Storage", "Azure Blob Storage"] },
+      { "name": "Infrastructure as Code", "technologies": ["Terraform", "Pulumi", "CloudFormation"] },
+      { "name": "Reliability", "technologies": ["CloudWatch", "Azure Monitor", "SLOs", "Incident Response"] }
+    ]
+  },
+  {
+    "name": "DevOps",
+    "description": "A practical DevOps path focused on collaboration, automation, platform operations, and reliability practices.",
+    "layers": [
+      { "name": "Source Control", "technologies": ["Git", "GitHub", "Branching Strategies"] },
+      { "name": "Automation", "technologies": ["Bash", "Python", "Make", "Taskfile"] },
+      { "name": "Containers", "technologies": ["Docker", "Docker Compose", "Container Security"] },
+      { "name": "Orchestration", "technologies": ["Kubernetes", "Helm", "Argo CD"] },
+      { "name": "Observability", "technologies": ["Logs", "Metrics", "Tracing", "Grafana"] }
+    ]
+  },
+  {
+    "name": "AI/ML",
+    "description": "A machine learning roadmap from data preparation and modeling to deployment, monitoring, and responsible AI practices.",
+    "layers": [
+      { "name": "Data Foundations", "technologies": ["Python", "Pandas", "NumPy", "SQL"] },
+      { "name": "Modeling", "technologies": ["Scikit-learn", "PyTorch", "TensorFlow"] },
+      { "name": "Experimentation", "technologies": ["Jupyter", "MLflow", "Weights & Biases"] },
+      { "name": "Deployment", "technologies": ["FastAPI", "Docker", "BentoML", "Vertex AI"] },
+      { "name": "Monitoring", "technologies": ["Model Drift", "Data Quality", "Responsible AI"] }
+    ]
+  },
+  {
+    "name": "Full Stack Development",
+    "description": "A complete web application path covering frontend, backend, databases, testing, deployment, and product polish.",
+    "layers": [
+      { "name": "Frontend", "technologies": ["HTML", "CSS", "TypeScript", "React", "Next.js"] },
+      { "name": "Backend", "technologies": ["Node.js", "REST APIs", "GraphQL", "Authentication"] },
+      { "name": "Database", "technologies": ["MongoDB", "PostgreSQL", "Redis"] },
+      { "name": "Testing", "technologies": ["Vitest", "Playwright", "API Testing"] },
+      { "name": "Deployment", "technologies": ["Render", "Vercel", "Docker", "CI/CD"] }
+    ]
+  }
+]

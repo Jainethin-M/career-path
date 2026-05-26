@@ -1,0 +1,39 @@
+{
+  "name": "CI/CD",
+  "description": "Continuous Integration and Continuous Deployment learning roadmap.",
+  "layers": [
+    {
+      "name": "Build",
+      "technologies": [
+        "Git",
+        "GitHub",
+        "Maven",
+        "Gradle"
+      ]
+    },
+    {
+      "name": "Test",
+      "technologies": [
+        "Jest",
+        "Cypress",
+        "JUnit"
+      ]
+    },
+    {
+      "name": "Deploy",
+      "technologies": [
+        "Docker",
+        "Kubernetes",
+        "AWS"
+      ]
+    },
+    {
+      "name": "Monitor",
+      "technologies": [
+        "Prometheus",
+        "Grafana",
+        "ELK Stack"
+      ]
+    }
+  ]
+}
